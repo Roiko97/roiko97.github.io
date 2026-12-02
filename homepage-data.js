@@ -23,6 +23,26 @@
     ],
     publications: [
 		{
+            year: "2027",
+            type: "Journal",
+            title: "大模型驱动的软件可靠性运行剖面自动化建模工具设计与实现",
+            authors: "尚京威, 汪晓曦, 许嘉熙, 黄智昌, 谭立国, 程俊伟*",
+            venue: "小型微型计算机系统,  2027.X",
+            badges: ["CCF-B"],
+            links: [],
+            selected: true
+        },
+		{
+            year: "2027",
+            type: "Journal",
+            title: "Heterogeneous graph diffusion with meta-path-aware fusion for recommendation",
+            authors: "Baoyuan Zheng, Chaobo He, Peng Mei, Junze Li, Junwei Cheng, Cheng Xian",
+            venue: "Neural Networks,  2027.X",
+            badges: ["CCF-B"],
+            links: [],
+            selected: true
+        },
+		{
             year: "2026",
             type: "Conference",
             title: "Entangled no more: Multi-domain decoupling for robust dynamic graph neural networks",
@@ -57,7 +77,7 @@
             type: "Journal",
             title: "Attributed network anomaly detection via feature masking and anomaly enhancement",
             authors: "Wenkai Zhang, Chaobo He, Junwei Cheng, Peng Mei, Feiyu Peng, Youda Mo",
-            venue: "IEEE Transactions on Computational Social Systems, 2026.X",
+            venue: "IEEE Transactions on Computational Social Systems, 2026.10",
             badges: ["CCF-C"],
             links: [],
             selected: true
@@ -395,6 +415,18 @@
         role: "主持",
         agency: "广西师范大学",
         period: "2026-2027"
+		},
+		{
+        title: "工信部揭榜挂帅",
+        role: "子课题负责人(2)",
+        agency: "工信部",
+        period: "2027-2029"
+		},
+		{
+        title: "工信部高质量专项",
+        role: "排序2",
+        agency: "工信部",
+        period: "2027-2029"
 		},
 	],
     service: [
