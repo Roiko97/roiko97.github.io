@@ -447,7 +447,7 @@
         },
         {
             title: "Area Chair/Program Committee for Conferences",
-            items: ["UAI 2026", "WSDM 2025", "ACM MM 2025-2026", "SIGIR 2025-2026", "CIKM 2026", "IJCNN 2027"]
+            items: ["UAI 2026", "WSDM 2025", "ACM MM 2025-2026", "SIGIR 2025-2026", "CIKM 2026", "IJCNN 2027", "WWW 2027"]
         }
     ]
 };
